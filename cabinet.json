@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "jam-floodlight-4461b1c0",
+  "title": "Floodlight",
+  "platform": "gbc",
+  "status": "development",
+  "supportedHardware": [
+    "Game Boy Color",
+    "ModRetro Chromatic"
+  ],
+  "changelog": "CHANGELOG.md",
+  "documents": [
+    "README.md",
+    "TESTING.md",
+    "STATUS.md"
+  ],
+  "builds": [
+    {
+      "rom": "dist/development/jam-floodlight-4461b1c0-a.gbc",
+      "sha256": "4461b1c0c0db718e1fb739f60fdc33d809c96fd28fb754cb6535672da1e617e1",
+      "version": "0.1.0",
+      "channel": "development",
+      "tests": "Verified matching GBDK builds and controller replays in PyBoy and the Cabinet core."
+    }
+  ],
+  "genre": [
+    "Arcade rescue"
+  ],
+  "description": "The same beam that guides the fleet draws a hungry shark. Throw light to one coast and race back to the other.",
+  "controls": [
+    "Left / Right aim the beam. Dark boats lose time.",
+    "Hold A to rush lit boats and speed up the shark.",
+    "Tap B to lure the shark to the aimed side, then turn away.",
+    "Start pauses. A or Start begins or retries."
+  ],
+  "instructions": "Bring eight sails home before losing three boats to the shark or the dark.",
+  "version": "0.1.0",
+  "screenshots": [
+    "cabinet/screenshots/01.png",
+    "cabinet/screenshots/02.png",
+    "cabinet/screenshots/03.png",
+    "cabinet/screenshots/04.png",
+    "cabinet/screenshots/05.png"
+  ],
+  "repository": "https://github.com/chrisbremmer/floodlight",
+  "tags": [
+    "Game jam"
+  ],
+  "cover": "cabinet/cover.png"
+}
